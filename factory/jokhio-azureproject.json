@@ -1,0 +1,15 @@
+{
+	"name": "jokhio-azureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "bb60c930-afeb-40c3-9258-ebc4b0e9c16d",
+		"tenantId": "377a1c11-bbd1-4339-b5bd-8f03a0e9784e"
+	}
+}
